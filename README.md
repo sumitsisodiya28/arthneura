@@ -126,3 +126,7 @@ Court only, no market:
 
 Persist notes: [docs/local-persist.md](docs/local-persist.md).
 Site: [arthneura.com/connect](https://arthneura.com/connect) — MCP URL is not live..
+
+## Contributing
+
+Open a pull request against `main`.
